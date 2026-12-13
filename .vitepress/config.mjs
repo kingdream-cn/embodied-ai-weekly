@@ -58,6 +58,7 @@ export default defineConfig({
       {
         text: '2026 年',
         items: [
+          { text: '第 51 期', link: '/issues/issue-51' },
           { text: '第 50 期', link: '/issues/issue-50' },
           { text: '第 49 期', link: '/issues/issue-49' },
           { text: '第 48 期', link: '/issues/issue-48' },
