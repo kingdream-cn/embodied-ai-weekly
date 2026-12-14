@@ -7,13 +7,13 @@
 - `main` 是唯一长期分支，保持可部署。
 - 每项改动从最新 `main` 创建一个短期分支，例如 `docs/简化投稿说明`、`fix/修正归期规则` 或 `publish/issue-52`。
 - 一个 PR 只处理一个主题。PR 描述写清改动、验证命令和是否影响投稿或部署。
-- 合入 `main` 前运行 `npm ci` 和 `npm run docs:build`。合入后由 GitHub Actions 发布网站，已合入分支可以删除。
-- 不建立长期 `develop` 分支，不直接向 `main` 推送周刊内容。
+- 涉及站点内容或代码时，安装锁定依赖并运行 `npm run docs:build`。合入后由 GitHub Actions 发布网站，已合入分支可以删除。
+- 每个 PR 以 `main` 为目标，维护期间保持任务分支单一主题。
 
 ## 内容维护
 
 - 历史文件 `issues/issue-XX.md`、期号、链接和正文结构保持稳定。
-- 新一期使用现有 frontmatter、二级板块、`::: card <kind>` 容器、三级条目标题，以及“核心亮点 / 团队参考 / 载体”字段。
+- 新一期使用现有 frontmatter、二级板块、`::: card <kind>` 容器、三级条目标题，以及“核心亮点 / 团队参考 / 载体”字段。可用容器类型为 `insight`、`tutorial`、`opensource`、`practice`、`review`、`lounge`、`paper`。
 - 内容加载器扫描 `issues/*.md` 自动生成归档卡片。侧边栏在 `.vitepress/config.mjs` 中维护，不再创建第二套期次列表。
 - 不把协作指引、私有台账或凭据写入网站内容、公开 Issue、构建产物或日志。
 
@@ -28,3 +28,5 @@
 ## 隐私与授权
 
 成员真实姓名、成员映射、完成台账、Webhook、签名密钥和访问令牌只能保留在私有侧。未经明确授权，不合并 `main`、发布周刊、修改真实 Issue 或发送通知。
+
+涉及文档源范围时，确认 AGENTS.md 未进入页面与搜索索引。
