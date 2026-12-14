@@ -14,38 +14,65 @@
 [![Last Commit](https://img.shields.io/github/last-commit/kingdream-cn/embodied-ai-weekly?style=flat-square&label=Last%20Commit)](https://github.com/kingdream-cn/embodied-ai-weekly/commits/main)
 [![Stars](https://img.shields.io/github/stars/kingdream-cn/embodied-ai-weekly?style=social)](https://github.com/kingdream-cn/embodied-ai-weekly/stargazers)
 
-🌐 **在线阅读：[kingdream-cn.github.io/embodied-ai-weekly](https://kingdream-cn.github.io/embodied-ai-weekly/)**
+🌐 **在线阅读：[kingdream-cn.github.io/embodied-ai-weekly](https://kingdream-cn.github.io/embodied-ai-weekly/)** · 📮 **[周刊投稿](https://github.com/kingdream-cn/embodied-ai-weekly/issues/new?template=submission.yml)** · 🤖 **[Agent 协作指引](AGENTS.md)**
 
 </div>
 
-## 本期投稿 · 第 48 期
+## 周刊投稿
 
-**收集：2026-11-15～11-21｜截稿：11 月 21 日 15:00（北京时间）**
+[打开投稿表单](https://github.com/kingdream-cn/embodied-ai-weekly/issues/new?template=submission.yml) · [查看全部期次（新期在前）](https://github.com/kingdream-cn/embodied-ai-weekly/milestones?direction=desc&sort=title&state=open)
 
-[提交投稿](https://github.com/kingdream-cn/embodied-ai-weekly/issues/new?template=submission.yml) · [本期全部](https://github.com/kingdream-cn/embodied-ai-weekly/issues?q=is%3Aissue%20milestone%3A%22%E7%AC%AC48%E6%9C%9F%22) · [待审核](https://github.com/kingdream-cn/embodied-ai-weekly/issues?q=is%3Aissue%20milestone%3A%22%E7%AC%AC48%E6%9C%9F%22%20label%3A%E5%BE%85%E5%AE%A1%E6%A0%B8) · [已收录](https://github.com/kingdream-cn/embodied-ai-weekly/issues?q=is%3Aissue%20milestone%3A%22%E7%AC%AC48%E6%9C%9F%22%20label%3A%E5%B7%B2%E6%94%B6%E5%BD%95) · [弃用](https://github.com/kingdream-cn/embodied-ai-weekly/issues?q=is%3Aissue%20milestone%3A%22%E7%AC%AC48%E6%9C%9F%22%20label%3A%E5%BC%83%E7%94%A8) · [期次列表（新期在前）](https://github.com/kingdream-cn/embodied-ai-weekly/milestones?direction=desc&sort=title&state=open)
+### 收稿时间和期次
 
-每期一个 **Milestone**。通过“周刊投稿”表单提交时，GitHub 默认添加 **待审核**；工作流会在主分支初始化三个审核标签，并为漏贴标签的新投稿补上“待审核”。
+每周六 **15:00（北京时间，Asia/Shanghai）** 切换期次。15:00 前的投稿归本期，15:00 起归下一期。期次以 Issue 创建时间为准；当前由维护者手动绑定 Milestone，并可处理特殊情况。每期一个 Milestone，历史期次保持 Open，发刊后在描述中注明“已发布”，方便在同一列表查找。
 
-维护者可在 Issue 右侧 **Labels（标签）** 手动选择 **待审核**、**已收录** 或 **弃用**。添加新状态后，工作流会自动移除另外两个状态标签。需要关闭时，收录用 **completed**，不采用用 **not planned**。编辑按收集日期绑定期次，并确认截稿后的投稿归属。
+收稿时间写在 Milestone 描述中，不设置 GitHub 截止日期，避免已发布期次出现误导性的逾期提醒。已审核的投稿 Issue 关闭后仍可在 Milestone 的 **Closed** 页签查看。
 
-<details>
-<summary>编辑快捷搜索（可直接复制）</summary>
+### 投稿步骤
+
+1. 登录已登记的本人 GitHub 账号，打开上方投稿表单；也可从 `Issues → New issue → 周刊投稿` 进入。不要选择 `Blank issue`。
+2. 标题填写 `[投稿] 具体内容名称`，表单版本保留 `v1`，按原文填写内容标题、公开 HTTPS 链接、推荐板块和载体类型。
+3. 补齐一句话推荐理由、原始要点或可核对摘录、团队参考建议。确认来源真实、声明属实后提交；每篇材料单独创建一个 Issue。
+4. 提交后检查 Issue 作者为本人、正文完整、状态为 `Open`，并确认带有 `待审核` 标签且归入正确期次。如需更正同一篇内容，编辑原 Issue。
+
+| 表单字段 | 填写要求 |
+| --- | --- |
+| 内容标题 | 5–160 字符，写清文章、论文或项目名称 |
+| 原文链接 | 单个公开 HTTPS 链接，不得包含密码或访问令牌 |
+| 推荐板块 | 从表单现有六类中选择 |
+| 载体类型 | 论文、文章、视频、开源项目、硬件资料或其他 |
+| 一句话推荐理由 | 20–500 字符，说明为什么值得团队阅读 |
+| 原始要点或可核对摘录 | 50–6000 字符；实验数据注明出处，不编造结论，也不要粘贴保密或大段受版权保护内容 |
+| 对团队的参考建议 | 20–1000 字符；无法判断时可写“暂不确定” |
+| 补充链接 | 选填，每行一个 HTTPS 链接，最多 5 个 |
+
+站点目前支持七类内容板块，但投稿表单提供其中六类，暂不包括“极客茶水间 & 脑暴碰撞”。请按表单实际选项提交。
+
+### 审核状态与完成率
+
+| 标签 | 含义 | 审核后关闭方式 |
+| --- | --- | --- |
+| 🟡 **待审核** | 投稿已收到，等待编辑审核 | 保持 Open |
+| 🟢 **已收录** | 已选入成稿 | `Completed` |
+| 🔴 **暂不收录** | 本期成稿未采用 | `Not planned` |
+
+编辑依据最终发布的周刊正文更新标签。投稿不等于入刊，标签可在 Issue 右侧的 **Labels** 手动调整；发布周刊时关闭已审核的投稿 Issue，Milestone 继续保持 Open。
+
+维护者核实后可在 Milestone 描述中填写投稿完成率，按应交成员去重统计。例如 16 人中有 10 人至少提交一篇，为 **62.5%（10/16 人）**。只填写匿名汇总人数，不公开成员名单。GitHub 自带的进度条按关联 Issue 的关闭比例计算，与成员投稿完成率含义不同。
+
+### 编辑常用搜索
+
+将 `N` 换成期号。查看已审核稿件时不要添加 `is:open`，以免漏掉已关闭的投稿。
 
 | 用途 | GitHub Issues 搜索语句 |
 | --- | --- |
-| 本期待审核 | `is:issue milestone:"第48期" label:待审核` |
-| 本期已收录（含已关闭） | `is:issue milestone:"第48期" label:已收录` |
-| 本期弃用（含已关闭） | `is:issue milestone:"第48期" label:弃用` |
-| 待归期投稿 | `is:issue is:open no:milestone "[投稿]" in:title` |
-| 全部未归期 Issue（含改过标题的投稿） | `is:issue is:open no:milestone` |
+| 本期全部投稿 | `is:issue milestone:"第N期"` |
+| 本期待审核 | `is:issue milestone:"第N期" label:待审核` |
+| 本期已收录 | `is:issue milestone:"第N期" label:已收录` |
+| 本期暂不收录 | `is:issue milestone:"第N期" label:暂不收录` |
+| 未归期投稿 | `is:issue is:open no:milestone` |
 
-搜索范围选本仓库；跨仓库搜索时加 `repo:kingdream-cn/embodied-ai-weekly`。查看已收录或弃用时保留上述语句，避免额外加 `is:open` 漏掉已关闭稿件。
-
-换期时创建新 Milestone，并更新本节期号、日期和搜索链接；发刊后关闭对应 Milestone。新投稿目前由编辑手动归期。
-
-> **完成度口径**：GitHub 原生进度条按“已关闭 ÷ 总数”计算，不能改公式。仓库工作流会将编辑使用的“完成度”同步到 Milestone 描述首行，公式为 `（1 - 已关闭投稿数 ÷ 总投稿数）× 100%`；因此第 47 期 20 条投稿中关闭 1 条时显示 **95%**。
-
-</details>
+投稿 Issue 公开可见。不要填写成员真实姓名、内部资料、个人隐私、完成台账或密钥；这些信息保留在私有侧。
 
 ## 近期周刊
 
@@ -225,7 +252,7 @@ tags:
 
 **第 3 步：更新侧边栏**，在 `.vitepress/config.mjs` 的 `themeConfig.sidebar` 中补充新一期链接。
 
-**第 4 步：本地预览确认无误后**，提交并推送到 `main` 分支，等待 GitHub Actions 自动发布。
+**第 4 步：运行 `npm run docs:build` 并预览确认无误后**，从最新 `main` 创建短期分支并发起 PR。审核合入 `main` 后，现有 GitHub Actions 自动发布。
 
 ---
 
@@ -233,9 +260,13 @@ tags:
 
 ```text
 embodied-ai-weekly/
-├── .github/workflows/deploy.yml   # GitHub Actions 自动部署工作流
-├── .github/workflows/update-milestone-completion.yml  # 同步期次自定义完成度
-├── .github/workflows/manage-submission-status-labels.yml  # 初始化审核标签并保证每篇投稿仅有一个状态
+├── .github/
+│   ├── ISSUE_TEMPLATE/submission.yml # 周刊投稿表单
+│   └── workflows/
+│       ├── deploy.yml              # 活跃：构建并发布 GitHub Pages
+│       ├── manage-submission-status-labels.yml # 已停用：历史标签同步
+│       └── update-milestone-completion.yml     # 已停用：历史 Issue 完成率
+├── AGENTS.md                      # AI 编程助手的协作指引
 ├── .vitepress/
 │   ├── config.mjs                 # 站点配置（导航 / 侧边栏 / 搜索 / 卡片容器）
 │   └── theme/
@@ -262,9 +293,7 @@ embodied-ai-weekly/
 
 ### 团队每周投稿
 
-- 当前收集区间、期号及截稿时间见上方「本期投稿」，从本期入口直接筛选稿件。
-- 通过 [周刊投稿表单](https://github.com/kingdream-cn/embodied-ai-weekly/issues/new?template=submission.yml) 提交原文链接、推荐理由与可核对要点。提交后由编辑审核，提交不等于入刊。
-- 投稿 Issue 在公开仓库可见，请只填写可公开内容，不包含内部资料、个人隐私或密钥。
+请按上方[投稿流程](#周刊投稿)提交，并在创建后确认作者、正文、标签和 Milestone。问题可在原投稿 Issue 中补充说明；公开 Issue 不得包含成员名单、私有统计、内部资料、个人隐私或密钥。
 
 ### 推荐选题 / 内容勘误
 
@@ -273,10 +302,11 @@ embodied-ai-weekly/
 
 ### 代码与样式改进
 
-1. **Fork** 本仓库并新建分支，如 `feat/card-hover`、`fix/sidebar-link`；
-2. 提交时使用语义化前缀（与仓库历史风格保持一致）：`feat:` / `fix:` / `style:` / `docs:` / `chore:`；
-3. 建议一次 PR 只做一件事，并在 PR 描述中说明**变更内容**与**验证方式**；
-4. 发起 **Pull Request**，等待 Review 合入。
+1. 从最新 `main` 创建一个短期分支，如 `feat/card-hover`、`fix/sidebar-link` 或 `docs/readme`；
+2. 使用语义化提交前缀：`feat:` / `fix:` / `style:` / `docs:` / `chore:`；
+3. 一个 PR 聚焦一件事，在说明中写明**改动内容**和**验证方式**；
+4. 运行 `npm run docs:build`，发起目标为 `main` 的 **Pull Request**，等待 Review；
+5. 合入后由 GitHub Actions 自动部署，合入分支可以删除。仓库以 `main` 为唯一长期分支，不使用长期 `develop`。
 
 > 注意：周刊选题与文案保持统一的编辑口径，**新增/修改周刊内容**建议先通过 Issue 沟通，避免直接改动正文。
 
