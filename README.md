@@ -16,46 +16,9 @@
 
 🌐 **在线阅读：[kingdream-cn.github.io/embodied-ai-weekly](https://kingdream-cn.github.io/embodied-ai-weekly/)**
 
+📮 **团队投稿：[打开周刊投稿表单](https://github.com/kingdream-cn/embodied-ai-weekly/issues/new?template=submission.yml)** · **开发协作：[AGENTS.md](AGENTS.md)**
+
 </div>
-
-## 本期投稿 · 第 48 期
-
-**收集：2026-11-15～11-21｜截稿：11 月 21 日 15:00（北京时间）**
-
-[提交投稿](https://github.com/kingdream-cn/embodied-ai-weekly/issues/new?template=submission.yml) · [本期全部](https://github.com/kingdream-cn/embodied-ai-weekly/issues?q=is%3Aissue%20milestone%3A%22%E7%AC%AC48%E6%9C%9F%22) · [待审核](https://github.com/kingdream-cn/embodied-ai-weekly/issues?q=is%3Aissue%20milestone%3A%22%E7%AC%AC48%E6%9C%9F%22%20label%3A%E5%BE%85%E5%AE%A1%E6%A0%B8) · [已收录](https://github.com/kingdream-cn/embodied-ai-weekly/issues?q=is%3Aissue%20milestone%3A%22%E7%AC%AC48%E6%9C%9F%22%20label%3A%E5%B7%B2%E6%94%B6%E5%BD%95) · [弃用](https://github.com/kingdream-cn/embodied-ai-weekly/issues?q=is%3Aissue%20milestone%3A%22%E7%AC%AC48%E6%9C%9F%22%20label%3A%E5%BC%83%E7%94%A8) · [期次列表（新期在前）](https://github.com/kingdream-cn/embodied-ai-weekly/milestones?direction=desc&sort=title&state=open)
-
-每期一个 **Milestone**。通过“周刊投稿”表单提交时，GitHub 默认添加 **待审核**；工作流会在主分支初始化三个审核标签，并为漏贴标签的新投稿补上“待审核”。
-
-维护者可在 Issue 右侧 **Labels（标签）** 手动选择 **待审核**、**已收录** 或 **弃用**。添加新状态后，工作流会自动移除另外两个状态标签。需要关闭时，收录用 **completed**，不采用用 **not planned**。编辑按收集日期绑定期次，并确认截稿后的投稿归属。
-
-<details>
-<summary>编辑快捷搜索（可直接复制）</summary>
-
-| 用途 | GitHub Issues 搜索语句 |
-| --- | --- |
-| 本期待审核 | `is:issue milestone:"第48期" label:待审核` |
-| 本期已收录（含已关闭） | `is:issue milestone:"第48期" label:已收录` |
-| 本期弃用（含已关闭） | `is:issue milestone:"第48期" label:弃用` |
-| 待归期投稿 | `is:issue is:open no:milestone "[投稿]" in:title` |
-| 全部未归期 Issue（含改过标题的投稿） | `is:issue is:open no:milestone` |
-
-搜索范围选本仓库；跨仓库搜索时加 `repo:kingdream-cn/embodied-ai-weekly`。查看已收录或弃用时保留上述语句，避免额外加 `is:open` 漏掉已关闭稿件。
-
-换期时创建新 Milestone，并更新本节期号、日期和搜索链接；发刊后关闭对应 Milestone。新投稿目前由编辑手动归期。
-
-> **完成度口径**：GitHub 原生进度条按“已关闭 ÷ 总数”计算，不能改公式。仓库工作流会将编辑使用的“完成度”同步到 Milestone 描述首行，公式为 `（1 - 已关闭投稿数 ÷ 总投稿数）× 100%`；因此第 47 期 20 条投稿中关闭 1 条时显示 **95%**。
-
-</details>
-
-## 近期周刊
-
-| 期次 | 日期 | 本期看点 |
-| --- | --- | --- |
-| [第 51 期](issues/issue-51.md) | 2026-12-14 | 本期介绍机器人技能如何以可执行文档交付、Robot-Use Agent 的仿真训练与真机表现，以及真实场景推理数据集的任务状态标注。 |
-| [第 50 期](issues/issue-50.md) | 2026-12-07 | 本期关注稀疏指令下的人形全身控制、模型与制造评测边界，以及机械臂视觉抓取中的手眼标定。 |
-| [第 49 期](issues/issue-49.md) | 2026-11-30 | 本期关注具身模型的仿真评测、真机操作与后训练，并收录八界 Demo 挑战赛的机器人项目展示。 |
-| [第 48 期](issues/issue-48.md) | 2026-11-23 | 本期关注世界模型用于场景生成与仿真的边界、力觉在接触式操作中的作用，以及人形机器人量产与自主能力声明仍需怎样验证。 |
-
 
 ---
 
@@ -91,7 +54,7 @@
 - 🔍 **站内全文搜索**：基于 VitePress 本地索引，无需外部服务；
 - 🧭 **右侧大纲精准跳转**：卡片内的条目标题（三级标题）会被大纲解析，长文阅读不迷路；
 - 📚 **归档自动聚合**：`issues/*.md` 内容文件自动生成卡片网格（标题、日期、摘要、标签），无需手动维护列表；
-- 📅 **更新节奏稳定**：以周为单位持续更新（当前已更新至第 51 期）；
+- 📅 **更新节奏稳定**：以周为单位持续更新（当前已更新至第 46 期）；
 - 📱 **响应式布局**：桌面与移动端均有良好阅读体验；
 - 🚀 **CI/CD 自动部署**：推送到 `main` 即自动构建并上线 GitHub Pages。
 
@@ -225,7 +188,7 @@ tags:
 
 **第 3 步：更新侧边栏**，在 `.vitepress/config.mjs` 的 `themeConfig.sidebar` 中补充新一期链接。
 
-**第 4 步：本地预览确认无误后**，提交并推送到 `main` 分支，等待 GitHub Actions 自动发布。
+**第 4 步：本地运行 `npm run docs:build` 并预览确认无误后**，将改动提交到独立分支并发起 PR。经负责人审核合入 `main` 后，现有 GitHub Actions 自动构建并发布网站。
 
 ---
 
@@ -234,8 +197,6 @@ tags:
 ```text
 embodied-ai-weekly/
 ├── .github/workflows/deploy.yml   # GitHub Actions 自动部署工作流
-├── .github/workflows/update-milestone-completion.yml  # 同步期次自定义完成度
-├── .github/workflows/manage-submission-status-labels.yml  # 初始化审核标签并保证每篇投稿仅有一个状态
 ├── .vitepress/
 │   ├── config.mjs                 # 站点配置（导航 / 侧边栏 / 搜索 / 卡片容器）
 │   └── theme/
@@ -250,6 +211,8 @@ embodied-ai-weekly/
 │   └── ...                        # issue-XX.md
 ├── public/                        # 静态资源（logo 等，构建时原样拷贝）
 ├── screenshots/                   # README 项目截图
+├── AGENTS.md                      # AI 编程助手的仓库协作指引
+├── README.md                      # 项目介绍与团队投稿说明
 ├── index.md                       # 首页（Hero + 往期周刊网格）
 └── package.json
 ```
@@ -258,29 +221,42 @@ embodied-ai-weekly/
 
 ## 🤝 贡献指南
 
-欢迎任何形式的贡献，感谢你帮助这份周刊变得更好！
+### 投稿流程
 
-### 团队每周投稿
+每周六 15:00（北京时间）切换收稿期次。15:00 前创建的投稿归本期，15:00 起创建的投稿归下一期。投稿 Issue 会自动绑定对应 Milestone，维护者可以在 Issue 右侧手动调整。
 
-- 当前收集区间、期号及截稿时间见上方「本期投稿」，从本期入口直接筛选稿件。
-- 通过 [周刊投稿表单](https://github.com/kingdream-cn/embodied-ai-weekly/issues/new?template=submission.yml) 提交原文链接、推荐理由与可核对要点。提交后由编辑审核，提交不等于入刊。
-- 投稿 Issue 在公开仓库可见，请只填写可公开内容，不包含内部资料、个人隐私或密钥。
+1. 打开[周刊投稿表单](https://github.com/kingdream-cn/embodied-ai-weekly/issues/new?template=submission.yml)，每篇内容单独创建一个 Issue。
+2. 填写公开 HTTPS 原文链接、推荐理由、可核对要点和团队参考建议。
+3. 提交后检查 Issue 处于 `Open` 状态，并带有 `待审核` 标签。
+4. 编辑审核后使用唯一状态标签。`已收录` 为绿色，`暂不收录` 为红色，`待审核` 为黄色。
+5. 周刊发布后，关闭已审核的投稿 Issue。已收录使用 `Completed`，暂不收录使用 `Not planned`。
 
-### 推荐选题 / 内容勘误
+投稿 Issue 公开可见，请勿提交成员姓名映射、内部资料、密钥或其他隐私。修改同一篇内容时编辑原 Issue，推荐另一篇内容时新建 Issue。
 
-- 发现值得收录的文章、视频、开源项目，或发现正文链接失效、描述有误，请直接提交 [Issue](https://github.com/kingdream-cn/embodied-ai-weekly/issues)；
-- 推荐内容时，请附上**原文链接**与**一句话推荐理由**，便于快速评估。
+### 期次与统计
 
-### 代码与样式改进
+Milestone 按“第 N 期”命名并长期保持 Open，历史期次和当前期次都在同一个列表中。收稿时间、发布状态和全部投稿入口写在 Milestone 描述里。不要给已发布期次设置 GitHub 截止日期，避免产生误导性的逾期提示。
 
-1. **Fork** 本仓库并新建分支，如 `feat/card-hover`、`fix/sidebar-link`；
-2. 提交时使用语义化前缀（与仓库历史风格保持一致）：`feat:` / `fix:` / `style:` / `docs:` / `chore:`；
-3. 建议一次 PR 只做一件事，并在 PR 描述中说明**变更内容**与**验证方式**；
-4. 发起 **Pull Request**，等待 Review 合入。
+Milestone 描述中的“投稿完成率”按本期提交过的应交成员人数去重计算，例如 10/16 为 62.5%。GitHub 右侧的原生进度条只反映关联 Issue 的关闭比例，不能代表成员投稿完成率。
 
-> 注意：周刊选题与文案保持统一的编辑口径，**新增/修改周刊内容**建议先通过 Issue 沟通，避免直接改动正文。
+常用搜索语句如下，查看已关闭投稿时不要附加 `is:open`。
 
----
+| 用途 | 搜索语句 |
+| --- | --- |
+| 本期待审核 | `is:issue milestone:"第N期" label:待审核` |
+| 本期已收录 | `is:issue milestone:"第N期" label:已收录` |
+| 本期暂不收录 | `is:issue milestone:"第N期" label:暂不收录` |
+| 未归期投稿 | `is:issue is:open no:milestone "[投稿]" in:title` |
+
+### 网站内容
+
+新一期周刊放在 `issues/issue-XX.md`，沿用现有 frontmatter、二级板块、`::: card <kind>` 容器和“核心亮点 / 团队参考 / 载体”结构。内容加载器会自动扫描 `issues/*.md`，侧边栏仍在 `.vitepress/config.mjs` 中维护。
+
+本地验证使用 `npm ci` 和 `npm run docs:build`。完成后从 `main` 建短期分支，提交一个 PR，写明改动和验证结果。PR 合入 `main` 后会自动构建并发布网站，合入后的分支会自动删除。
+
+### AI 协作
+
+开发者或 AI 编程助手开始前请先阅读根目录 [AGENTS.md](AGENTS.md)。公开仓库只保存投稿、周刊正文和网站代码，私有台账、成员身份映射、通知凭据和访问令牌保留在私有侧。
 
 ## 📬 联系方式
 
