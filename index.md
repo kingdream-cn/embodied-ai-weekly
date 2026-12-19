@@ -1,18 +1,8 @@
 ---
-layout: home
-
-hero:
-  name: 具身智能周刊
-  text: Embodied AI Weekly
-  tagline: 人形机器人 · 灵巧操作 · 世界模型 · 自主导航
-  actions:
-    - theme: brand
-      text: 查看往期
-      link: /issues/
+layout: page
+sidebar: false
+title: 首页
+description: Embodied AI Weekly — 每周精选人形机器人、灵巧操作、世界模型与自主导航的前沿论文、开源项目与工程实践。
 ---
 
-# 往期周刊
-
-每周精选具身智能领域的前沿论文、Demo 与团队动态。
-
-<IssuesGrid />
+<WeeklyHome />
