@@ -297,7 +297,7 @@ export default defineConfig({
     logo: '/logo.svg',
     nav: [
       { text: '首页', link: '/' },
-      { text: '最新一期', link: '/issues/issue-51' },
+      { text: '最新一期', link: '/issues/issue-52' },
       { text: '往期归档', link: '/issues/' },
       {
         text: '我要投稿',
@@ -320,6 +320,7 @@ export default defineConfig({
         {
           text: '2026 年',
           items: [
+            { text: '第 52 期', link: '/issues/issue-52' },
             { text: '第 51 期', link: '/issues/issue-51' },
             { text: '第 50 期', link: '/issues/issue-50' },
             { text: '第 49 期', link: '/issues/issue-49' },
